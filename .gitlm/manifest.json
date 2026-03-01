@@ -1,0 +1,211 @@
+{
+  "files": {
+    "AGENT.md": {
+      "notebook_title": "Antigravity-NotebookLM",
+      "notebook_id": "df72f116-cdab-425f-b70d-f3ad4b3ed908",
+      "source_id": "21c3d3bb-4aa8-4be6-bcdf-4ad1bd7843bc",
+      "local_hash": "sha256:f8b00b385083cd5c498bd8dc0bd8d9dff94a4ab8ba10e44d4fe06a887dbcf210",
+      "remote_hash": "sha256:f8b00b385083cd5c498bd8dc0bd8d9dff94a4ab8ba10e44d4fe06a887dbcf210",
+      "last_pushed": "2026-03-01T02:18:44.864254+00:00",
+      "last_pulled": null
+    },
+    "CLAUDE.md": {
+      "notebook_title": "Antigravity-NotebookLM",
+      "notebook_id": "df72f116-cdab-425f-b70d-f3ad4b3ed908",
+      "source_id": "3f1b3d50-a2c9-4e71-b9a1-8dcaebb9488f",
+      "local_hash": "sha256:e91dde3cb6cea5281ac5faced47c7714085a4ac9a0f0a4ddb705a095827be8b9",
+      "remote_hash": "sha256:e91dde3cb6cea5281ac5faced47c7714085a4ac9a0f0a4ddb705a095827be8b9",
+      "last_pushed": "2026-03-01T02:18:47.263558+00:00",
+      "last_pulled": null
+    },
+    "README.md": {
+      "notebook_title": "Antigravity-NotebookLM",
+      "notebook_id": "df72f116-cdab-425f-b70d-f3ad4b3ed908",
+      "source_id": "a33d41a8-24b5-4abd-9065-782dc2360d97",
+      "local_hash": "sha256:55026afdc381dc5ba583d0129287b621fb0836ecfd5566c571ac693e6b5c8ea7",
+      "remote_hash": "sha256:55026afdc381dc5ba583d0129287b621fb0836ecfd5566c571ac693e6b5c8ea7",
+      "last_pushed": "2026-03-01T02:18:50.152393+00:00",
+      "last_pulled": null
+    },
+    "brain.md": {
+      "notebook_title": "Antigravity-NotebookLM",
+      "notebook_id": "df72f116-cdab-425f-b70d-f3ad4b3ed908",
+      "source_id": "eae8fb0c-14e1-4002-8568-2cc74e62f584",
+      "local_hash": "sha256:2618b8cef9a6d5dbc6527873b95d8be7c0ecd70c3ca3e71490549440b8278c2c",
+      "remote_hash": "sha256:2618b8cef9a6d5dbc6527873b95d8be7c0ecd70c3ca3e71490549440b8278c2c",
+      "last_pushed": "2026-03-01T02:18:52.907990+00:00",
+      "last_pulled": null
+    },
+    "project_summary.md": {
+      "notebook_title": "Antigravity-NotebookLM",
+      "notebook_id": "df72f116-cdab-425f-b70d-f3ad4b3ed908",
+      "source_id": "204137d2-4fc6-4ddb-bc06-63facd1bf1b6",
+      "local_hash": "sha256:62f8a0cc460f1b032f1b0a3f45c7da6e76ebefdf4e8cbb6a5150dbeefa364748",
+      "remote_hash": "sha256:62f8a0cc460f1b032f1b0a3f45c7da6e76ebefdf4e8cbb6a5150dbeefa364748",
+      "last_pushed": "2026-03-01T02:18:54.708229+00:00",
+      "last_pulled": null
+    },
+    "pyproject.toml": {
+      "notebook_title": "Antigravity-NotebookLM",
+      "notebook_id": "df72f116-cdab-425f-b70d-f3ad4b3ed908",
+      "source_id": null,
+      "local_hash": "sha256:1bfb788c279a78bfa6dabe99344f25d09fef3d6355f040f9e18ded07c2d47476",
+      "remote_hash": "sha256:1bfb788c279a78bfa6dabe99344f25d09fef3d6355f040f9e18ded07c2d47476",
+      "last_pushed": "2026-03-01T02:18:56.435969+00:00",
+      "last_pulled": null
+    },
+    ".pytest_cache/README.md": {
+      "notebook_title": "Antigravity-NotebookLM / .pytest_cache",
+      "notebook_id": "1e76a5cb-9a8d-4d08-aaec-eaff01c1c0fe",
+      "source_id": "90a71793-421f-4deb-a835-c7aa613c8ed9",
+      "local_hash": "sha256:73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad",
+      "remote_hash": "sha256:73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad",
+      "last_pushed": "2026-03-01T02:18:59.130151+00:00",
+      "last_pulled": null
+    },
+    "gitlm/__init__.py": {
+      "notebook_title": "Antigravity-NotebookLM / gitlm",
+      "notebook_id": "08a9e199-3cb1-4ad2-bf6c-8ac6ef4a073e",
+      "source_id": null,
+      "local_hash": "sha256:6d3bc9ca491a3de4242bb88a203846ea235ca6b9d3e8dc11607357c31d5d2dda",
+      "remote_hash": "sha256:6d3bc9ca491a3de4242bb88a203846ea235ca6b9d3e8dc11607357c31d5d2dda",
+      "last_pushed": "2026-03-01T02:19:01.150794+00:00",
+      "last_pulled": null
+    },
+    "gitlm/__main__.py": {
+      "notebook_title": "Antigravity-NotebookLM / gitlm",
+      "notebook_id": "08a9e199-3cb1-4ad2-bf6c-8ac6ef4a073e",
+      "source_id": null,
+      "local_hash": "sha256:0815dddc63eadd3d938ee04b0a62333b0bffbcc9124206fc93dadfada5478d01",
+      "remote_hash": "sha256:0815dddc63eadd3d938ee04b0a62333b0bffbcc9124206fc93dadfada5478d01",
+      "last_pushed": "2026-03-01T02:19:02.739958+00:00",
+      "last_pulled": null
+    },
+    "gitlm/cli.py": {
+      "notebook_title": "Antigravity-NotebookLM / gitlm",
+      "notebook_id": "08a9e199-3cb1-4ad2-bf6c-8ac6ef4a073e",
+      "source_id": "285129f1-4df8-41c0-b956-6f6d18c4a44e",
+      "local_hash": "sha256:ae88e2a9233190b229f8afe5ba9a927fe9de66297adb2eea39dc45fb3d92da04",
+      "remote_hash": "sha256:ae88e2a9233190b229f8afe5ba9a927fe9de66297adb2eea39dc45fb3d92da04",
+      "last_pushed": "2026-03-01T02:19:04.890123+00:00",
+      "last_pulled": null
+    },
+    "gitlm/manifest.py": {
+      "notebook_title": "Antigravity-NotebookLM / gitlm",
+      "notebook_id": "08a9e199-3cb1-4ad2-bf6c-8ac6ef4a073e",
+      "source_id": null,
+      "local_hash": "sha256:a5ea89cbf68aa8611c28930591e36393602ce263be63a8c3f043c69bd7ce94e5",
+      "remote_hash": "sha256:a5ea89cbf68aa8611c28930591e36393602ce263be63a8c3f043c69bd7ce94e5",
+      "last_pushed": "2026-03-01T02:19:06.487110+00:00",
+      "last_pulled": null
+    },
+    "gitlm/registry.py": {
+      "notebook_title": "Antigravity-NotebookLM / gitlm",
+      "notebook_id": "08a9e199-3cb1-4ad2-bf6c-8ac6ef4a073e",
+      "source_id": null,
+      "local_hash": "sha256:9a44d233305ce25213a5aeacaf57817bee6ba3e1d668831bb7b3c12b807ac52a",
+      "remote_hash": "sha256:9a44d233305ce25213a5aeacaf57817bee6ba3e1d668831bb7b3c12b807ac52a",
+      "last_pushed": "2026-03-01T02:19:08.065810+00:00",
+      "last_pulled": null
+    },
+    "gitlm/commands/__init__.py": {
+      "notebook_title": "Antigravity-NotebookLM / gitlm / commands",
+      "notebook_id": "0c59e2ec-f523-4a22-9f6a-e48e07f80e20",
+      "source_id": null,
+      "local_hash": "sha256:297104e8f6b53694661c7c53d1f54bc1c45348f7461569fa8e6ecd304b1471e4",
+      "remote_hash": "sha256:297104e8f6b53694661c7c53d1f54bc1c45348f7461569fa8e6ecd304b1471e4",
+      "last_pushed": "2026-03-01T02:19:10.047350+00:00",
+      "last_pulled": null
+    },
+    "gitlm/commands/clone.py": {
+      "notebook_title": "Antigravity-NotebookLM / gitlm / commands",
+      "notebook_id": "0c59e2ec-f523-4a22-9f6a-e48e07f80e20",
+      "source_id": null,
+      "local_hash": "sha256:78d9b243b7b934db701450dab148c4209d661da283f4c5282fe2104f7018be93",
+      "remote_hash": "sha256:78d9b243b7b934db701450dab148c4209d661da283f4c5282fe2104f7018be93",
+      "last_pushed": "2026-03-01T02:19:11.824786+00:00",
+      "last_pulled": null
+    },
+    "gitlm/commands/fetch.py": {
+      "notebook_title": "Antigravity-NotebookLM / gitlm / commands",
+      "notebook_id": "0c59e2ec-f523-4a22-9f6a-e48e07f80e20",
+      "source_id": null,
+      "local_hash": "sha256:a2de43821b0a887199cdf82e0b7e07316bdaa853a322f94bf638c44b9ff1cc36",
+      "remote_hash": "sha256:a2de43821b0a887199cdf82e0b7e07316bdaa853a322f94bf638c44b9ff1cc36",
+      "last_pushed": "2026-03-01T02:19:13.394291+00:00",
+      "last_pulled": null
+    },
+    "gitlm/commands/init.py": {
+      "notebook_title": "Antigravity-NotebookLM / gitlm / commands",
+      "notebook_id": "0c59e2ec-f523-4a22-9f6a-e48e07f80e20",
+      "source_id": null,
+      "local_hash": "sha256:f74bebb7316460d820bedbab76fba8c919a3f7462241ac9493fc70504093ddf7",
+      "remote_hash": "sha256:f74bebb7316460d820bedbab76fba8c919a3f7462241ac9493fc70504093ddf7",
+      "last_pushed": "2026-03-01T02:19:15.069299+00:00",
+      "last_pulled": null
+    },
+    "gitlm/commands/pull.py": {
+      "notebook_title": "Antigravity-NotebookLM / gitlm / commands",
+      "notebook_id": "0c59e2ec-f523-4a22-9f6a-e48e07f80e20",
+      "source_id": null,
+      "local_hash": "sha256:9f5ec096bf3343f6f262c8d72218d73f9caac5e42ee18c368cef92d38d086166",
+      "remote_hash": "sha256:9f5ec096bf3343f6f262c8d72218d73f9caac5e42ee18c368cef92d38d086166",
+      "last_pushed": "2026-03-01T02:19:16.873398+00:00",
+      "last_pulled": null
+    },
+    "gitlm/commands/push.py": {
+      "notebook_title": "Antigravity-NotebookLM / gitlm / commands",
+      "notebook_id": "0c59e2ec-f523-4a22-9f6a-e48e07f80e20",
+      "source_id": null,
+      "local_hash": "sha256:5b0224ba8d0348ef8569a756182f131b86f6985c824a85bec67cf065441b1421",
+      "remote_hash": "sha256:5b0224ba8d0348ef8569a756182f131b86f6985c824a85bec67cf065441b1421",
+      "last_pushed": "2026-03-01T02:19:18.447396+00:00",
+      "last_pulled": null
+    },
+    "gitlm/commands/status.py": {
+      "notebook_title": "Antigravity-NotebookLM / gitlm / commands",
+      "notebook_id": "0c59e2ec-f523-4a22-9f6a-e48e07f80e20",
+      "source_id": null,
+      "local_hash": "sha256:651ad0da74d1c05cc13063309872f2740d68b6c395d3fe7caeaae2522904e081",
+      "remote_hash": "sha256:651ad0da74d1c05cc13063309872f2740d68b6c395d3fe7caeaae2522904e081",
+      "last_pushed": "2026-03-01T02:19:19.847981+00:00",
+      "last_pulled": null
+    },
+    "scripts/install_hooks.sh": {
+      "notebook_title": "Antigravity-NotebookLM / scripts",
+      "notebook_id": "6768b63f-60b4-4778-a058-7a50ca961a75",
+      "source_id": null,
+      "local_hash": "sha256:85922d4b99f78d54c7e67d26d7cebc7c4a406841e26a543c1533eb5aa8fcf551",
+      "remote_hash": "sha256:85922d4b99f78d54c7e67d26d7cebc7c4a406841e26a543c1533eb5aa8fcf551",
+      "last_pushed": "2026-03-01T02:19:21.592238+00:00",
+      "last_pulled": null
+    },
+    "scripts/sync_to_notebook.py": {
+      "notebook_title": "Antigravity-NotebookLM / scripts",
+      "notebook_id": "6768b63f-60b4-4778-a058-7a50ca961a75",
+      "source_id": null,
+      "local_hash": "sha256:9473031667fae26794a321142c4e6ca8bc22b491c1502f9b4b91885f162fd03d",
+      "remote_hash": "sha256:9473031667fae26794a321142c4e6ca8bc22b491c1502f9b4b91885f162fd03d",
+      "last_pushed": "2026-03-01T02:19:23.023965+00:00",
+      "last_pulled": null
+    },
+    "scripts/test_gitlm.py": {
+      "notebook_title": "Antigravity-NotebookLM / scripts",
+      "notebook_id": "6768b63f-60b4-4778-a058-7a50ca961a75",
+      "source_id": null,
+      "local_hash": "sha256:796a24a768e470206465610b06e436f0257e13909e5419afb0376224ac9155e6",
+      "remote_hash": "sha256:796a24a768e470206465610b06e436f0257e13909e5419afb0376224ac9155e6",
+      "last_pushed": "2026-03-01T02:19:24.482863+00:00",
+      "last_pulled": null
+    },
+    "scripts/test_sync.py": {
+      "notebook_title": "Antigravity-NotebookLM / scripts",
+      "notebook_id": "6768b63f-60b4-4778-a058-7a50ca961a75",
+      "source_id": null,
+      "local_hash": "sha256:9a39642112c711eef4f0793eab07ec2ab11346cc1d9467eed840acd6104ed3d6",
+      "remote_hash": "sha256:9a39642112c711eef4f0793eab07ec2ab11346cc1d9467eed840acd6104ed3d6",
+      "last_pushed": "2026-03-01T02:19:26.297182+00:00",
+      "last_pulled": null
+    }
+  }
+}

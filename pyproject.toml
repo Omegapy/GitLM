@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gitlm"
+version = "0.1.0"
+description = "Git-like CLI for NotebookLM as a cloud remote"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+gitlm = "gitlm.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["gitlm"]

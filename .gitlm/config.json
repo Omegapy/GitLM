@@ -1,0 +1,31 @@
+{
+  "project_name": "Antigravity-NotebookLM",
+  "allowed_extensions": [
+    ".md",
+    ".py",
+    ".txt",
+    ".sh",
+    ".json",
+    ".yaml",
+    ".yml",
+    ".toml"
+  ],
+  "ignored_files": [
+    ".env",
+    ".gitignore",
+    ".python-version",
+    "task.md",
+    "implementation_plan.md",
+    "notebook_registry.json",
+    "manifest.json",
+    "config.json"
+  ],
+  "ignored_dirs": [
+    ".git",
+    ".venv",
+    ".gemini",
+    "__pycache__",
+    ".gitlm",
+    "node_modules"
+  ]
+}

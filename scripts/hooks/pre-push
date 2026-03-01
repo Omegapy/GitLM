@@ -1,0 +1,24 @@
+#!/bin/sh
+# pre-push — Sync changed files to NotebookLM before pushing.
+#
+# Git passes the remote name ($1) and remote URL ($2) as arguments.
+# Pushed refs are delivered via stdin in the format:
+#   <local-ref> SP <local-sha1> SP <remote-ref> SP <remote-sha1> LF
+#
+# Install this hook by running:
+#   bash scripts/install_hooks.sh
+
+# Resolve the repo root regardless of where git calls this from
+REPO_ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
+
+# Use the project venv python so the correct env is always active
+PYTHON="$REPO_ROOT/.venv/bin/python"
+if [ ! -f "$PYTHON" ]; then
+    # Fallback to system python3 (e.g. before venv is created)
+    PYTHON="python3"
+fi
+
+# Pipe stdin (the pushed refs) through to the sync script
+# exit 0 regardless — never block the push due to a NotebookLM failure
+cat | "$PYTHON" "$REPO_ROOT/scripts/sync_to_notebook.py" "$1" "$2"
+exit 0
